@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Meridian</title>
+  <meta name="description" content="Website development, data analysis, bioinformatics, graphic design, KoboToolbox expert, time series analysis. Hire Christopher for projects." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="false">
+          <img src="assets/images/logo.png" alt="Christopher Sparta logo" />
+        </div>
+        <div>
+          <div class="name-title">Meridian</div>
+          <div class="name-subtitle">Web dev • Data analysis • Bioinformatics</div>
+        </div>
+      </div>
+      <nav aria-label="Main navigation">
+        <div class="mobile-menu-btn">
+          <i class="fas fa-bars"></i>
+        </div>
+        <ul class="nav-list">
+          <li><a href="#home"><i class="fas fa-home"></i> Home</a></li>
+          <li><a href="#services"><i class="fas fa-cogs"></i> Services</a></li>
+          <li><a href="#portfolio"><i class="fas fa-briefcase"></i> Portfolio</a></li>
+          <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+          <li><a href="#about"><i class="fas fa-user"></i> About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section with Background Image and Overlay Text -->
+  <section class="hero" id="home" role="banner">
+    <div class="hero-background">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="hero-content">
+        <h1>The Meridian</h1>
+        <h1 class="fade-in-up">Build beautiful websites and do deep data work, I make both.</h1>
+        <p class="fade-in-up delay-1">I design and develop modern websites (HTML/CSS/JS), clean & analyse data, do bioinformatics and time-series modelling, plus graphic design and KoboToolbox form builds. Scroll to see my work.</p>
+        
+        <div class="skills-grid fade-in-up delay-2">
+          <div class="skill-card">
+            <div class="skill-icon">
+              <img src="assets/images/website.jpg" alt="Website development">
+            </div>
+            <div class="skill-info">
+              <strong>Website Development</strong>
+              <div class="muted">HTML • CSS • JavaScript • React</div>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">
+              <img src="assets/images/Data image.jpg" alt="Data analysis">
+            </div>
+            <div class="skill-info">
+              <strong>Data Analysis</strong>
+              <div class="muted">R • Python • Stata • SQL</div>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">
+              <img src="assets/images/bioinformatics.jpg" alt="Bioinformatics">
+            </div>
+            <div class="skill-info">
+              <strong>Bioinformatics</strong>
+              <div class="muted">Genome Analysis • Pipelines</div>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-icon">
+              <img src="assets/images/graphics.jpg" alt="Graphic design">
+            </div>
+            <div class="skill-info">
+              <strong>Graphic Design</strong>
+              <div class="muted">Logos • Posters • UI/UX</div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="stats fade-in-up delay-3">
+          <div class="stat-item">
+            <span class="stat-number" data-target="50">0</span><span>+</span>
+            <span class="stat-label">Projects Completed</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="5">0</span><span>+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="100">0</span><span>%</span>
+            <span class="stat-label">Client Satisfaction</span>
+          </div>
+        </div>
+        
+        <div class="cta-buttons fade-in-up delay-4">
+          <button class="btn btn-primary pulse-animation" onclick="scrollToContact()">
+            <i class="fas fa-rocket"></i> Start a Project
+          </button>
+          <a class="btn btn-outline" href="#portfolio">
+            <i class="fas fa-eye"></i> View Portfolio
+          </a>
+          <a href="#contact" class="btn btn-ghost">
+            <i class="fas fa-download"></i> Download CV
+          </a>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator">
+      <span>Scroll Down</span>
+      <div class="mouse">
+        <div class="wheel"></div>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- About Section -->
+    <section id="about" class="section">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-image slide-in-left">
+          <img src="assets/images/logo.png" alt="Christopher Sparta">
+        </div>
+        <div class="about-content slide-in-right">
+          <h3>Hi!</h3>
+          <p>A passionate Web Developers and Data Specialists with expertise in creating modern websites and analyzing complex datasets.</p>
+          <p>We combine technical skills with creative thinking to deliver solutions that not only work well but also look great.</p>
+          <div class="about-skills">
+            <div class="skill-tag">HTML5 & CSS3</div>
+            <div class="skill-tag">JavaScript</div>
+            <div class="skill-tag">Python</div>
+            <div class="skill-tag">R Programming</div>
+            <div class="skill-tag">Bioinformatics</div>
+            <div class="skill-tag">UI/UX Design</div>
+            <div class="skill-tag">KoboToolbox</div>
+            <div class="skill-tag">Data Visualization</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section" aria-labelledby="services-heading">
+      <h2 id="services-heading" class="section-title">My Services</h2>
+      <p class="section-subtitle">Comprehensive solutions tailored to your needs</p>
+      <div class="services-grid">
+        <div class="service-card slide-in-left">
+          <div class="service-icon">
+            <i class="fas fa-code"></i>
+          </div>
+          <h3>Website Development</h3>
+          <p class="muted">Responsive websites, landing pages, e-commerce solutions</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> Mobile-First Design</li>
+            <li><i class="fas fa-check"></i> SEO Optimized</li>
+            <li><i class="fas fa-check"></i> Fast Loading</li>
+          </ul>
+        </div>
+        <div class="service-card slide-in-left delay-1">
+          <div class="service-icon">
+            <i class="fas fa-chart-line"></i>
+          </div>
+          <h3>Data Analysis</h3>
+          <p class="muted">Data cleaning, analysis, visualization, and reporting</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> Statistical Analysis</li>
+            <li><i class="fas fa-check"></i> Interactive Dashboards</li>
+            <li><i class="fas fa-check"></i> Predictive Modeling</li>
+          </ul>
+        </div>
+        <div class="service-card slide-in-left delay-2">
+          <div class="service-icon">
+            <i class="fas fa-chart-area"></i>
+          </div>
+          <h3>Time Series Analysis</h3>
+          <p class="muted">Forecasting and model selection (ARIMA, SARIMA)</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> Trend Analysis</li>
+            <li><i class="fas fa-check"></i> Seasonality Detection</li>
+            <li><i class="fas fa-check"></i> Accurate Forecasting</li>
+          </ul>
+        </div>
+        <div class="service-card slide-in-left delay-3">
+          <div class="service-icon">
+            <i class="fas fa-dna"></i>
+          </div>
+          <h3>Bioinformatics</h3>
+          <p class="muted">Genome analysis, pipeline development, data processing</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> Genome Assembly</li>
+            <li><i class="fas fa-check"></i> Sequence Analysis</li>
+            <li><i class="fas fa-check"></i> Pipeline Automation</li>
+          </ul>
+        </div>
+        <div class="service-card slide-in-left delay-4">
+          <div class="service-icon">
+            <i class="fas fa-clipboard-list"></i>
+          </div>
+          <h3>KoboToolbox</h3>
+          <p class="muted">Form design, data collection, and analysis</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> XLSForm Design</li>
+            <li><i class="fas fa-check"></i> Data Collection Setup</li>
+            <li><i class="fas fa-check"></i> Result Analysis</li>
+          </ul>
+        </div>
+        <div class="service-card slide-in-left delay-5">
+          <div class="service-icon">
+            <i class="fas fa-paint-brush"></i>
+          </div>
+          <h3>Graphic Design</h3>
+          <p class="muted">Branding, social media graphics, presentations</p>
+          <ul class="service-features">
+            <li><i class="fas fa-check"></i> Logo Design</li>
+            <li><i class="fas fa-check"></i> Marketing Materials</li>
+            <li><i class="fas fa-check"></i> Infographics</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section portfolio">
+      <h2 class="section-title">My Portfolio</h2>
+      <p class="section-subtitle">Recent projects showcasing my skills and expertise</p>
+      
+      <div class="portfolio-filter">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="web">Web Development</button>
+        <button class="filter-btn" data-filter="data">Data Analysis</button>
+        <button class="filter-btn" data-filter="design">Design</button>
+      </div>
+      
+      <div class="portfolio-grid">
+        <article class="project-card zoom-in" data-category="web">
+          <div class="project-image">
+            <img src="assets/images/ec.jpg" alt="E-commerce Website">
+            <div class="project-overlay">
+              <a href="#" class="view-project"><i class="fas fa-external-link-alt"></i> View Project</a>
+            </div>
+          </div>
+          <div class="project-meta">
+            <div class="project-tags">
+              <span class="tag">HTML/CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">Responsive</span>
+            </div>
+            <h3>E-commerce Website</h3>
+            <p class="muted">Complete online store with shopping cart and payment integration.</p>
+            <div class="project-links">
+              <a href="#"><i class="fas fa-eye"></i> Live Demo</a>
+              <a href="#"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </article>
+        
+        <article class="project-card zoom-in delay-1" data-category="data">
+          <div class="project-image">
+            <img src="assets/images/cocid.jpg" alt="COVID-19 Data Analysis">
+            <div class="project-overlay">
+              <a href="#" class="view-project"><i class="fas fa-external-link-alt"></i> View Project</a>
+            </div>
+          </div>
+          <div class="project-meta">
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">Pandas</span>
+              <span class="tag">Matplotlib</span>
+            </div>
+            <h3>COVID-19 Data Analysis</h3>
+            <p class="muted">Time series analysis and forecasting of pandemic data.</p>
+            <div class="project-links">
+              <a href="#"><i class="fas fa-chart-line"></i> Analysis</a>
+              <a href="#"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </article>
+        
+        <article class="project-card zoom-in delay-2" data-category="bioinformatics">
+          <div class="project-image">
+            <img src="assets/images/gc.jpg" alt="Genome Analysis Pipeline">
+            <div class="project-overlay">
+              <a href="#" class="view-project"><i class="fas fa-external-link-alt"></i> View Project</a>
+            </div>
+          </div>
+          <div class="project-meta">
+            <div class="project-tags">
+              <span class="tag">Bioinformatics</span>
+              <span class="tag">Python</span>
+              <span class="tag">NGS</span>
+            </div>
+            <h3>Genome Analysis Pipeline</h3>
+            <p class="muted">Automated pipeline for next-generation sequencing data.</p>
+            <div class="project-links">
+              <a href="#"><i class="fas fa-file-alt"></i> Report</a>
+              <a href="#"><i class="fab fa-github"></i> Pipeline</a>
+            </div>
+          </div>
+        </article>
+        
+        <article class="project-card zoom-in" data-category="design">
+          <div class="project-image">
+            <img src="assets/images/graphics.jpg" alt="Brand Identity Design">
+            <div class="project-overlay">
+              <a href="#" class="view-project"><i class="fas fa-external-link-alt"></i> View Project</a>
+            </div>
+          </div>
+          <div class="project-meta">
+            <div class="project-tags">
+              <span class="tag">Logo Design</span>
+              <span class="tag">Branding</span>
+              <span class="tag">Adobe Suite</span>
+            </div>
+            <h3>Brand Identity Package</h3>
+            <p class="muted">Complete branding for a tech startup including logo and guidelines.</p>
+            <div class="project-links">
+              <a href="#"><i class="fas fa-image"></i> Gallery</a>
+              <a href="#"><i class="fas fa-download"></i> Assets</a>
+            </div>
+          </div>
+        </article>
+        
+        <article class="project-card zoom-in delay-1" data-category="web">
+          <div class="project-image">
+            <img src="assets/images/website.jpg" alt="Portfolio Website">
+            <div class="project-overlay">
+              <a href="#" class="view-project"><i class="fas fa-external-link-alt"></i> View Project</a>
+            </div>
+          </div>
+          <div class="project-meta">
+            <div class="project-tags">
+              <span class="tag">React</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">Animation</span>
+            </div>
+            <h3>Interactive Portfolio</h3>
+            <p class="muted">Dynamic portfolio website with smooth animations and interactions.</p>
+            <div class="project-links">
+              <a href="#"><i class="fas fa-eye"></i> Live Demo</a>
+              <a href="#"><i class="fab fa-github"></i> Source</a>
+            </div>
+          </div>
+        </article>
+        
+        <article class="project-card zoom-in delay-2" data-category="data">
+          <div class="project-image">
+            <img src="assets/images/Data image.jpg" alt="Sales Dashboard">
+            <div class="project-overlay">
+              <a href="#" class="view-project"><i class="fas fa-external-link-alt"></i> View Project</a>
+            </div>
+          </div>
+          <div class="project-meta">
+            <div class="project-tags">
+              <span class="tag">Tableau</span>
+              <span class="tag">SQL</span>
+              <span class="tag">Dashboard</span>
+            </div>
+            <h3>Sales Analytics Dashboard</h3>
+            <p class="muted">Interactive dashboard for sales performance tracking and analysis.</p>
+            <div class="project-links">
+              <a href="#"><i class="fas fa-chart-bar"></i> Dashboard</a>
+              <a href="#"><i class="fas fa-database"></i> Dataset</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <h2 class="section-title">Get In Touch</h2>
+      <p class="section-subtitle">Have a project in mind? Let's work together!</p>
+      
+      <div class="contact-container">
+        <div class="contact-info slide-in-left">
+          <h3>Contact Information</h3>
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <div>
+              <strong>Email</strong>
+              <p><a href="mailto:meridian@gmail.com">meridian@gmail.com</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <div>
+              <strong>Phone / WhatsApp</strong>
+              <p>+265 888 199 235</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div>
+              <strong>Location</strong>
+              <p>Malawi • Available Worldwide</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-clock"></i>
+            <div>
+              <strong>Working Hours</strong>
+              <p>Monday - Friday: 9AM - 6PM</p>
+              <p>Response Time: Within 24 hours</p>
+            </div>
+          </div>
+          
+          <div class="social-section">
+            <h4>Connect with me</h4>
+            <div class="social-links">
+              <a href="#" aria-label="LinkedIn" class="social-link linkedin">
+                <i class="fab fa-linkedin"></i>
+                <span>LinkedIn</span>
+              </a>
+              <a href="#" aria-label="GitHub" class="social-link github">
+                <i class="fab fa-github"></i>
+                <span>GitHub</span>
+              </a>
+              <a href="#" aria-label="Upwork" class="social-link upwork">
+                <i class="fas fa-briefcase"></i>
+                <span>Upwork</span>
+              </a>
+              <a href="#" aria-label="Twitter" class="social-link twitter">
+                <i class="fab fa-twitter"></i>
+                <span>Twitter</span>
+              </a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="contact-form slide-in-right">
+          <form id="contactForm" aria-label="Contact form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input id="name" name="name" placeholder="Enter your name" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input id="email" name="email" type="email" placeholder="your.email@example.com" required>
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="subject">Project Type</label>
+              <select id="subject" name="subject">
+                <option value="">Select a service</option>
+                <option value="web">Website Development</option>
+                <option value="data">Data Analysis</option>
+                <option value="bio">Bioinformatics</option>
+                <option value="kobo">KoboToolbox</option>
+                <option value="design">Graphic Design</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="budget">Project Budget (USD)</label>
+              <select id="budget" name="budget">
+                <option value="">Select budget range</option>
+                <option value="500-1000">$500 - $1,000</option>
+                <option value="1000-5000">$1,000 - $5,000</option>
+                <option value="5000+">$5,000+</option>
+                <option value="custom">Custom Quote</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="message">Project Details *</label>
+              <textarea id="message" name="message" rows="6" placeholder="Tell me about your project, timeline, and any specific requirements..." required></textarea>
+            </div>
+            
+            <div class="form-footer">
+              <button class="btn btn-primary" type="submit">
+                <i class="fas fa-paper-plane"></i> Send Message
+              </button>
+              <p class="form-note">I typically respond within 24 hours</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+      <div class="newsletter-content">
+        <h3>Stay Updated</h3>
+        <p>Subscribe to my newsletter for tips, tutorials, and project updates.</p>
+        <form class="newsletter-form">
+          <input type="email" placeholder="Enter your email" required>
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-logo">
+            <img src="assets/images/logo.png" alt="Christopher Sparta">
+            <div>
+              <h3>Meridian</h3>
+              <p>Web & Data Specialist</p>
+            </div>
+          </div>
+          <p>Creating digital solutions that combine technical excellence with beautiful design.</p>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Web Development</a></li>
+            <li><a href="#services">Data Analysis</a></li>
+            <li><a href="#services">Bioinformatics</a></li>
+            <li><a href="#services">Graphic Design</a></li>
+            <li><a href="#services">KoboToolbox</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <div class="footer-contact">
+            <p><i class="fas fa-envelope"></i> meridian@gmail.com</p>
+            <p><i class="fas fa-phone"></i> +265 888 199 235</p>
+            <p><i class="fas fa-map-marker-alt"></i> Malawi, Africa</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <div>&copy; <span id="year"></span> Meridian. All rights reserved.</div>
+        <div class="footer-subtitle">Built with <i class="fas fa-heart"></i> using HTML, CSS & JavaScript</div>
+        <div class="footer-social">
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Upwork"><i class="fas fa-briefcase"></i></a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="back-to-top" id="backToTop">
+      <i class="fas fa-arrow-up"></i>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
